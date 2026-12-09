@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: clonex-userbot
+    env: docker
+    dockerfilePath: ./Dockerfile
+    region: singapore
+    plan: free
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: PORT
+        value: 8080
+      - key: API_ID
+        value: 39662504
+      - key: API_HASH
+        value: efa25173b3be311d4573cc534c56c893
+      - key: OWNER_ID
+        value: 8678930384
+      - key: PHONE_NUMBER
+        value: "+12539004541"
+    autoDeploy: true
