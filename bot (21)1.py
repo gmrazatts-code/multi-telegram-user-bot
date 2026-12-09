@@ -37,15 +37,16 @@ except ImportError:
     from backports.zoneinfo import ZoneInfo
 
 # ═══════════════ CONFIG ═══════════════
-API_ID       = int(os.getenv("API_ID", "39662504"))
-API_HASH     = os.getenv("API_HASH", "efa25173b3be311d4573cc534c56c893")
-BOT_TOKEN    = os.getenv("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
-OWNER_ID     = int(os.getenv("OWNER_ID", "8678930384"))
-MONGO_URI    = os.getenv("MONGO_URI", "")
+API_ID       = int(os.getenv("API_ID", "30691236"))
+API_HASH     = os.getenv("API_HASH", "a671315d0c57857157343b4")
+BOT_TOKEN    = os.getenv("BOT_TOKEN", "9179628062:AAFpgLNLSWnhdlzErRkhURPoOBhPoE6LOLM")
+OWNER_ID     = int(os.getenv("OWNER_ID", "8106886489"))
+MONGO_URI    = os.getenv("MONGO_URI", "mongodb+srv://Goodmorning5c5c5f:7890uiophjklvbnm@cluster0.4nasndg.mongodb.net/")
 
 WEATHER_API_KEY = os.getenv("WEATHER_API_KEY", "1e74d518ef89c703e791594f953df2a4")
 NEWS_API_KEY    = os.getenv("NEWS_API_KEY", "c25f877f4c654be7980fee363be93302")
-GROQ_API_KEY    = os.getenv("GROQ_API_KEY", "")
+GROQ_API_KEY    = os.getenv("GROQ_API_KEY", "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
+")
 
 DATA_DIR = Path(os.getenv("DATA_DIR", "/tmp/clonex_data"))
 DATA_DIR.mkdir(exist_ok=True, parents=True)
