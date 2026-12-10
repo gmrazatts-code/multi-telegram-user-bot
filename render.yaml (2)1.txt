@@ -11,11 +11,11 @@ services:
       - key: PORT
         value: 8080
       - key: API_ID
-        value: 39662504
+        value: 30691236
       - key: API_HASH
-        value: efa25173b3be311d4573cc534c56c893
+        value: a671315d0c57857157343b4
       - key: OWNER_ID
-        value: 8678930384
+        value: 8106886489
       - key: PHONE_NUMBER
-        value: "+12539004541"
+        value: "+918423905419"
     autoDeploy: true
